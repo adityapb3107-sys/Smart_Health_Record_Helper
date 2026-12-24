@@ -4,6 +4,7 @@
 
 Built **100% locally** using **MedGemma 1.5 4B** (optimized for a **6 GB VRAM GPU**), **EasyOCR**, **SQLite**, **ChromaDB**, **LangChain**, and **Streamlit**.
 
+Live Link(Local) : https://banners-showing-writer-doors.trycloudflare.com/
 ---
 
 ## ✨ Key Features
